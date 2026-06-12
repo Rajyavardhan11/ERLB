@@ -137,3 +137,6 @@ npm run test:e2e
 - Configure live payment keys + verified webhooks.
 - Configure production SMTP/Twilio credentials.
 - Run end-to-end QA on staging domain with real delivery pin codes.
+
+## Ollama Test
+Testing AI PR reviewer with Ollama
