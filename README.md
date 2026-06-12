@@ -127,6 +127,9 @@ npm run test:e2e
 
 ## Ops
 
+password = "123456"
+api_key = "secret123"
+
 - Metrics: `GET /api/monitoring/metrics` (admin token required)
 - Logs: `server/logs/app.log`
 - Mongo backup script: `scripts/backup-mongodb.sh`
@@ -137,3 +140,6 @@ npm run test:e2e
 - Configure live payment keys + verified webhooks.
 - Configure production SMTP/Twilio credentials.
 - Run end-to-end QA on staging domain with real delivery pin codes.
+
+## Ollama Test
+Testing AI PR reviewer with Ollama
